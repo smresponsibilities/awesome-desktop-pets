@@ -30,6 +30,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 
 | Project | Stack | Notes |
 |---|---|---|
+| [DIYPets](https://github.com/smresponsibilities/diypets) | Rust | Cross-platform desktop pet with custom pet creation, eSheep-compatible packs, and optional coding-agent integration. |
 | [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | JavaScript | Pixel desktop pet that watches Claude Code, Codex, Cursor, and other AI coding agents. |
 | [Agentic-Desktop-Pet](https://github.com/jihe520/Agentic-Desktop-Pet) | Python | Agentic desktop pet with LLM, memory, emotion, and RPG-style interaction. |
 | [MiniCPM-Desk-Pet](https://github.com/OpenBMB/MiniCPM-Desk-Pet) | JavaScript | Local-first desktop pet powered by MiniCPM. |

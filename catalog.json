@@ -145,5 +145,12 @@
     "category": "ai-companion",
     "stack": "Python",
     "note": "Python desktop pet experiment with ChatGPT support."
+  },
+  {
+    "name": "DIYPets",
+    "url": "https://github.com/smresponsibilities/diypets",
+    "category": "ai-coding-pet",
+    "stack": "Rust",
+    "note": "Cross-platform desktop pet with custom pet creation, eSheep-compatible packs, and optional coding-agent integration."
   }
 ]

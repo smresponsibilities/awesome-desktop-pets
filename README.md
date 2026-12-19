@@ -54,6 +54,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 
 | Project | Stack | Notes |
 |---|---|---|
+| [Desktop Pet Launcher](https://github.com/wangling-miao/Desktop-Pet-Launcher) | Rust/Tauri, TypeScript/React | Transparent desktop pet launcher with sprite packages, click-through windows, and packaged Windows, macOS, and Linux releases. |
 | [Shijima-Qt](https://github.com/pixelomer/Shijima-Qt) | C++ | Shimeji desktop pet runner. |
 | [UnityDesktopPetFramework](https://github.com/OnyxAmber/UnityDesktopPetFramework) | C# | Transparent-window interactive example based on Unity URP. |
 | [3d-desktop-pet](https://github.com/zlmica/3d-desktop-pet) | Vue | 3D desktop pet experiment. |

@@ -145,5 +145,12 @@
     "category": "ai-companion",
     "stack": "Python",
     "note": "Python desktop pet experiment with ChatGPT support."
+  },
+  {
+    "name": "Desktop Pet Launcher",
+    "url": "https://github.com/wangling-miao/Desktop-Pet-Launcher",
+    "category": "runner",
+    "stack": "Rust/Tauri, TypeScript/React",
+    "note": "Transparent desktop pet launcher with sprite packages, click-through windows, and packaged Windows, macOS, and Linux releases."
   }
 ]
